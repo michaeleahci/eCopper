@@ -1,0 +1,17 @@
+{
+  "name": "e-copper",
+  "version": "1.0.0",
+  "description": "铜加工厂网店前台和后台管理系统",
+  "scripts": {
+    "dev:api": "cd api && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:admin": "cd admin && npm run dev",
+    "install:all": "npm install && cd api && npm install && cd ../frontend && npm install && cd ../admin && npm install",
+    "start:api": "cd api && npm start",
+    "start:frontend": "cd frontend && npm run build && npm run preview",
+    "start:admin": "cd admin && npm run build && npm run preview"
+  },
+  "keywords": ["copper", "ecommerce", "admin"],
+  "author": "",
+  "license": "MIT"
+}
